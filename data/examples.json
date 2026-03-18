@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "summary": "Technical phrasing creates perceived status friction despite mild intent.",
+    "utterance_original": "You're overfitting to surface-level lexical patterns.",
+    "source_register": "technical",
+    "listener_baseline": "plainspoken",
+    "underlying_intent": "You're focusing too much on wording instead of meaning.",
+    "likely_misread": "You're talking down to me.",
+    "drift_labels": ["REGISTER_MISMATCH", "STATUS_FRICTION"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "I think the wording is getting in the way of the main idea.",
+      "symbolic": "The surface is starting to overshadow the structure underneath.",
+      "technical": "The interpretation may be collapsing too early onto lexical features."
+    },
+    "rationale": "High abstraction density mismatched with a direct-speaking baseline."
+  },
+  {
+    "id": 2,
+    "summary": "Precision language lands as nitpicking for a plainspoken listener.",
+    "utterance_original": "That’s not strictly accurate under most definitions.",
+    "source_register": "technical",
+    "listener_baseline": "plainspoken",
+    "underlying_intent": "This needs a small correction.",
+    "likely_misread": "You're nitpicking me.",
+    "drift_labels": ["FRAME_COLLISION", "STATUS_FRICTION"],
+    "risk": "low",
+    "rewrites": {
+      "plainspoken": "That’s mostly right, just a small detail to tweak.",
+      "symbolic": "It’s close, but slightly off center.",
+      "technical": "The statement holds broadly but fails under stricter definitions."
+    },
+    "rationale": "Precision language interpreted as social correction."
+  },
+  {
+    "id": 3,
+    "summary": "System framing clashes with an accountability-first baseline.",
+    "utterance_original": "That outcome is an emergent property of the system.",
+    "source_register": "technical",
+    "listener_baseline": "accountability-focused",
+    "underlying_intent": "It’s not just one person’s fault.",
+    "likely_misread": "You're avoiding responsibility.",
+    "drift_labels": ["FRAME_COLLISION", "BASELINE_MISREAD"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "This happened because of how everything is set up, not just one person.",
+      "symbolic": "The system produced the result, not a single actor.",
+      "technical": "The result arises from system-level interactions rather than individual action."
+    },
+    "rationale": "System framing clashes with accountability baseline."
+  },
+  {
+    "id": 4,
+    "summary": "Symbolic language is misread as vague by a literal listener.",
+    "utterance_original": "The map is starting to replace the territory.",
+    "source_register": "symbolic",
+    "listener_baseline": "literal",
+    "underlying_intent": "The model is overriding reality.",
+    "likely_misread": "This is vague nonsense.",
+    "drift_labels": ["SYMBOLIC_LITERAL_SPLIT"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "The model is starting to matter more than what's actually happening.",
+      "symbolic": "The representation is eclipsing the real.",
+      "technical": "The abstraction is overriding empirical grounding."
+    },
+    "rationale": "Metaphor not grounded for literal listener."
+  },
+  {
+    "id": 5,
+    "summary": "Symbolic critique triggers identity threat and defensiveness.",
+    "utterance_original": "You're guarding the structure more than the truth.",
+    "source_register": "symbolic",
+    "listener_baseline": "defensive",
+    "underlying_intent": "You might be protecting your framework too much.",
+    "likely_misread": "You're calling me dishonest.",
+    "drift_labels": ["IDENTITY_THREAT", "SYMBOLIC_LITERAL_SPLIT"],
+    "risk": "high",
+    "rewrites": {
+      "plainspoken": "It feels like you're sticking with your framework even when it might need adjusting.",
+      "symbolic": "The form is being protected more than the signal.",
+      "technical": "There may be bias toward preserving the current model over updating it."
+    },
+    "rationale": "Symbolic phrasing triggers identity defense."
+  },
+  {
+    "id": 6,
+    "summary": "Direct plainspoken feedback reads as dismissal to a status-sensitive listener.",
+    "utterance_original": "That doesn’t make sense.",
+    "source_register": "plainspoken",
+    "listener_baseline": "status-sensitive",
+    "underlying_intent": "I don’t understand your reasoning.",
+    "likely_misread": "You're dismissing me.",
+    "drift_labels": ["AFFECT_OVERLAY", "BASELINE_MISREAD"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "I might be missing something—can you explain how you got there?",
+      "symbolic": "I’m not seeing the path between the pieces.",
+      "technical": "The reasoning path isn’t clear to me yet."
+    },
+    "rationale": "Direct phrasing interpreted as dismissal."
+  },
+  {
+    "id": 7,
+    "summary": "Symbolic wording sounds ornamental when the listener expects concrete grounding.",
+    "utterance_original": "We're polishing the lantern and forgetting the road.",
+    "source_register": "symbolic",
+    "listener_baseline": "literal",
+    "underlying_intent": "We're improving presentation while losing track of the real objective.",
+    "likely_misread": "You're being poetic instead of saying anything specific.",
+    "drift_labels": ["SYMBOLIC_LITERAL_SPLIT", "FRAME_COLLISION"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "We're spending energy on presentation instead of the actual goal.",
+      "symbolic": "The light is getting brighter while the direction disappears.",
+      "technical": "Optimization effort is concentrating on presentation layers rather than the core objective."
+    },
+    "rationale": "Image-heavy framing is heard as fluff by a listener who prioritizes direct referents."
+  },
+  {
+    "id": 8,
+    "summary": "Narrative framing reads as exaggeration for a rigor-focused listener.",
+    "utterance_original": "We keep replaying the same failure arc with different costumes.",
+    "source_register": "symbolic",
+    "listener_baseline": "rigor-focused",
+    "underlying_intent": "The pattern is repeating even though the surface details change.",
+    "likely_misread": "You're dramatizing instead of giving evidence.",
+    "drift_labels": ["FRAME_COLLISION", "SYMBOLIC_LITERAL_SPLIT"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "We keep hitting the same pattern even when the details look different.",
+      "symbolic": "The plot keeps returning under a new mask.",
+      "technical": "The underlying failure pattern appears stable across superficially different cases."
+    },
+    "rationale": "Narrative compression lands as overstatement when the baseline rewards explicit evidence over metaphor."
+  },
+  {
+    "id": 9,
+    "summary": "Casual wording is misread as weak rigor rather than a bid for clarity.",
+    "utterance_original": "The whole setup is kind of wobbly.",
+    "source_register": "plainspoken",
+    "listener_baseline": "rigor-focused",
+    "underlying_intent": "The structure seems unstable and may fail under pressure.",
+    "likely_misread": "You don't have a serious analysis.",
+    "drift_labels": ["REGISTER_MISMATCH", "BASELINE_MISREAD"],
+    "risk": "low",
+    "rewrites": {
+      "plainspoken": "The setup seems unstable in a few important places.",
+      "symbolic": "The frame is standing, but it isn't bearing weight well.",
+      "technical": "The current structure appears insufficiently stable under expected conditions."
+    },
+    "rationale": "Informal language is heard as under-specified by a listener calibrated for analytic precision."
+  },
+  {
+    "id": 10,
+    "summary": "Blunt simplification is heard as a competence attack by a status-sensitive listener.",
+    "utterance_original": "You're making this way more complicated than it is.",
+    "source_register": "plainspoken",
+    "listener_baseline": "status-sensitive",
+    "underlying_intent": "There may be a simpler framing that solves the same problem.",
+    "likely_misread": "You're saying I'm overcomplicating because I'm not sharp enough.",
+    "drift_labels": ["STATUS_FRICTION", "AFFECT_OVERLAY"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "I think there may be a simpler way to frame this.",
+      "symbolic": "We may be building extra scaffolding around a smaller structure.",
+      "technical": "The current analysis may be introducing complexity beyond what the problem requires."
+    },
+    "rationale": "Compression toward simplicity can sound like a rank move when the listener is sensitive to status implications."
+  },
+  {
+    "id": 11,
+    "summary": "An intuitive concern is misread as unsupported criticism by a rigor-focused listener.",
+    "utterance_original": "Something about this feels off.",
+    "source_register": "plainspoken",
+    "listener_baseline": "rigor-focused",
+    "underlying_intent": "I notice a pattern-level concern but can't articulate it fully yet.",
+    "likely_misread": "You're criticizing it without reasons.",
+    "drift_labels": ["FRAME_COLLISION", "BASELINE_MISREAD"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "I have a concern here, but I need another minute to pin down exactly why.",
+      "symbolic": "The shape holds together, but the signal isn't sitting right.",
+      "technical": "I have a weak prior that something is misaligned, though the failure mode is not yet localized."
+    },
+    "rationale": "Pre-verbal pattern detection clashes with a listener who expects criticism to arrive already evidenced."
+  },
+  {
+    "id": 12,
+    "summary": "A push for simplicity is misread as contempt for depth-oriented thinking.",
+    "utterance_original": "I think you're thinking too hard about it.",
+    "source_register": "plainspoken",
+    "listener_baseline": "depth-oriented",
+    "underlying_intent": "The current level of analysis may be overshooting what the situation needs.",
+    "likely_misread": "You don't value careful thought.",
+    "drift_labels": ["STATUS_FRICTION", "FRAME_COLLISION"],
+    "risk": "medium",
+    "rewrites": {
+      "plainspoken": "I wonder if a simpler read might already be enough here.",
+      "symbolic": "We may be digging below the floor we actually need to stand on.",
+      "technical": "The analysis may be exceeding the resolution this decision requires."
+    },
+    "rationale": "Advice to reduce analysis can sound anti-depth when the listener treats depth as a core virtue."
+  }
+]
